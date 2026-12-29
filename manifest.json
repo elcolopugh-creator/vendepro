@@ -1,0 +1,20 @@
+{
+  "name": "VendePro PNL — Asistente de Salón",
+  "short_name": "VendePro PNL",
+  "description": "Asistente de bolsillo con psicología de ventas (PNL, SPIN, Voss, Cialdini, Neuroventas) para salón retail y cierres de Life Seguros (Naldo Plus).",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#F8F9FA",
+  "theme_color": "#D90429",
+  "lang": "es-AR",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
